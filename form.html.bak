@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Registration form</title>
+  </head>
+  <body bgcolor="pink">
+  <form action="register.py" method="post">
+  <fieldset>
+  <table align="center">
+  <tr>
+        <td colspan "2" align="center"> 
+			 <h2>student registration form</h2>
+			 </td>
+		 </tr>
+		 </table>
+		 <br><br>
+			<label for="password">password:</label>
+			<input type="password" name="passwordtype" placeholder="enter password" required>
+		 <br><br>
+		 <label for="Emailtype">Email:</label>
+			<input type="Email" name="Emailtype" placeholder="enter email" required>
+		 <br><br>
+		 <label for="numbertype">Number:</label>
+			<input type="number" name="numbertype" placeholder="enter number">
+		 <br><br>
+		 <label for="name">Name:</label>
+			<input type="name" name="name" placeholder="enter name" required>
+		 <br><br>
+		 <label for="datatype">Data:</label>
+			<input type="data" name="data" placeholder="select Data">
+		 <br><br>
+		 <label for="timetype">time:</label>
+			<input type="time" name="time">
+		 <br><br>
+<button type="submit">Submit</button>
+<button type="reset">reset</button>
+</fieldset>
+</form>
+</body>
+</html>
+
